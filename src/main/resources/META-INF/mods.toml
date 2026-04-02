@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[dependencies.shippingcontainer]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.shippingcontainer]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+    modId="shippingcontainer"
+    version="1.0.0"
+    displayName="Shipping Container Mod"
+    description='''
+Adds placeable shipping containers as functional storage and decoration blocks.
+Containers come in multiple colors, can be stacked, and provide large inventory storage.
+'''
